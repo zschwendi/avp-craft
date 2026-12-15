@@ -204,7 +204,7 @@ tokens or signing material. Fixes and pull requests are welcome.
   [shinyquagsire23](https://github.com/shinyquagsire23), via
   [rebelancap/Klepton](https://github.com/rebelancap/Klepton): the app and
   runtime foundation.
-- [Vivecraft](https://github.com/Vivecraft/VivecraftMod), Minecrift and
+- [Vivecraft](https://github.com/Vivecraft/VivecraftMod), Minecraft and
   [QuestCraft](https://github.com/QuestCraftPlusPlus/QuestCraft): VR support
   and controller work.
 - Fabric, Sodium, ANGLE, LWJGL, GraalVM and more: see
